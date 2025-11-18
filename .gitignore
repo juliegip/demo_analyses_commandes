@@ -1,0 +1,5 @@
+.venv/
+data_in/
+models/
+.DS_Store
+output/
